@@ -17,3 +17,11 @@ But sadly I still need to create at least one billing account before redeeming t
 
 ## A2. Solution
 Yes, this year unfortunately you'll need to provide your card information.
+
+## Q3. How do I redeem Amazon AWS voucher
+I've received voucher from Amazon Cloud, but where do I enter it?
+
+## A3. Use the following link:
+https://aws.amazon.com/awscredits/
+
+And by the way, the voucher is worth $20.
