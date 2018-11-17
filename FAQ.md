@@ -8,3 +8,12 @@ You can use the following command
 ```
 zip -FF filename1.zip --out filename2.zip -fz
 ```
+
+## Q2. Do I need credit / debit card to run Google Cloud?
+I've received voucher for Google Cloud, I read on Stackoverflow I need to access this URL:
+https://console.cloud.google.com/billing/redeem
+
+But sadly I still need to create at least one billing account before redeeming the coupon code - which means - I need to connect my account with credit / debit card, is that correct?
+
+## A2. Solution
+Yes, this year unfortunately you'll need to provide your card information.
