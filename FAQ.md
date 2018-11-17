@@ -9,7 +9,7 @@ You can use the following command
 zip -FF filename1.zip --out filename2.zip -fz
 ```
 
-## Q2. Do I need credit / debit card to run Google Cloud?
+## Q2. Do I need credit / debit card to activate Google Cloud?
 I've received voucher for Google Cloud, I read on Stackoverflow I need to access this URL:
 https://console.cloud.google.com/billing/redeem
 
